@@ -1,4 +1,4 @@
-package by.parakhnevich.mssc_brewery;
+package by.parakhnevich.msscbrewery;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

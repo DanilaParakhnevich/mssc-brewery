@@ -1,4 +1,4 @@
-package by.parakhnevich.mssc_brewery;
+package by.parakhnevich.msscbrewery;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
