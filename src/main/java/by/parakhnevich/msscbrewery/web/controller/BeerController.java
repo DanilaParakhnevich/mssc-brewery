@@ -12,6 +12,7 @@ import java.util.UUID;
 /**
  * Created by agallochum on 2026-01-12
  */
+@Deprecated()
 @RequestMapping("/api/v1/beer")
 @RestController
 public class BeerController {
@@ -43,6 +44,12 @@ public class BeerController {
         beerService.updateBeer(beerId, beerDto);
 
         return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    @DeleteMapping("/{beerId}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deleteBeer(@PathVariable("beerId") UUID beerId) {
+        beerService.deleteById(beerId);
     }
 
 }
